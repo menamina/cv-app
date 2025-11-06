@@ -1,3 +1,5 @@
+import { useState } from 'react';
+
 function Experience(){
     const [companyName, setCompanyName] = useState("");
     const [title, setTitle] = useState("");
@@ -34,3 +36,5 @@ function Experience(){
         </div>
     )
 }
+
+export default Experience;
