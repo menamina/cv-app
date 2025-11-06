@@ -9,8 +9,7 @@ function Experience(){
                 <label htmlFor="End date" reqeuired>End Date:</label> <input type="date" />
             </form>
             <div class="edit submit btn">
-                <button>edit</button>
-                <button>submit</button>
+                <button onClick = >submit</button>
             </div>
         </div>
     )

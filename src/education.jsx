@@ -8,7 +8,6 @@ function Education(){
                 <label htmlFor="Date Completed Degree" reqeuired>Date Completed:</label> <input type="date" />
             </form>
             <div class="edit submit btn">
-                <button>edit</button>
                 <button>submit</button>
             </div>
         </div>
