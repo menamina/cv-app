@@ -27,7 +27,7 @@ function Info(){
 
     return (
         <div>
-            <h1>Contact Info</h1>
+            <h2>Contact Info</h2>
             <form>
                 <label htmlFor="Name" required>Name:</label> <input type="text" value={name} onChange={(e) => setName(e.target.value)} />
                 <label htmlFor="Email" required>Email:</label> <input type="email" value={email} onChange={(e) => setEmail(e.target.value)}/>
