@@ -1,4 +1,5 @@
 import {useState} from 'react';
+import './styles/info.css';
 
 function Info(){
     
@@ -29,9 +30,17 @@ function Info(){
         <div>
             <h2>Contact Info</h2>
             <form>
-                <label htmlFor="Name" required>Name:</label> <input type="text" value={name} onChange={(e) => setName(e.target.value)} />
-                <label htmlFor="Email" required>Email:</label> <input type="email" value={email} onChange={(e) => setEmail(e.target.value)}/>
-                <label htmlFor="Phone" reqeuired>Phone</label> <input type="number" value={phoneNum} onChange={(e) => setPhone(e.target.value)} />
+                <div>
+                    <label htmlFor="Name" required>Name:</label> <input type="text" value={name} onChange={(e) => setName(e.target.value)} />
+                </div>
+
+                <div>
+                    <label htmlFor="Email" required>Email:</label> <input type="email" value={email} onChange={(e) => setEmail(e.target.value)}/>
+                </div>
+
+                <div>
+                    <label htmlFor="Phone" reqeuired>Phone</label> <input type="number" value={phoneNum} onChange={(e) => setPhone(e.target.value)} />
+                </div>
                 <button onClick={handleSubmit}>submit</button>
             </form>
         </div>

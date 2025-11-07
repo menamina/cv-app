@@ -16,7 +16,7 @@ function Experience(){
                 <p>From: {startDate}</p>
                 <p>Until: {endDate}</p>
 
-                <button onClick={() => setSubmitted(false)}></button>
+                <button onClick={() => setSubmitted(false)}>Edit</button>
             </div>
         )
     }
@@ -25,14 +25,13 @@ function Experience(){
         <div>
             <h2>Relevant Experience</h2>
             <form>
-                <label htmlFor="Company name" required>Company Name:</label> <input type="text" value={companyName} onChange={(e) => setCompanyName(e.target.value)}/>
-                <label htmlFor="Title" required>Title:</label> <input type="text" value={title} onChange={(e) => setTitle(e.target.value)} />
-                <label htmlFor="Start date" reqeuired>Start Date:</label> <input type="date" value={startDate} onChange={(e) => setStart(e.target.value)}/>
-                <label htmlFor="End date" reqeuired>End Date:</label> <input type="date" value={endDate} onChange={(e) => setEnd(e.target.value)} />
-            </form>
-            <div class="edit submit btn">
+                <div><label htmlFor="Company name" required>Company Name:</label> <input type="text" value={companyName} onChange={(e) => setCompanyName(e.target.value)}/></div>
+                <div><label htmlFor="Title" required>Title:</label> <input type="text" value={title} onChange={(e) => setTitle(e.target.value)} /></div>
+                <div><label htmlFor="Start date" reqeuired>Start Date:</label> <input type="date" value={startDate} onChange={(e) => setStart(e.target.value)}/></div>
+                <div><label htmlFor="End date" reqeuired>End Date:</label> <input type="date" value={endDate} onChange={(e) => setEnd(e.target.value)} /> </div>
+
                 <button onClick={() => setSubmitted(true)} >submit</button>
-            </div>
+            </form>
         </div>
     )
 }

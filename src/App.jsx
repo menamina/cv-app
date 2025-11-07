@@ -7,7 +7,6 @@ import Experience from './experience.jsx';
 import Education from './education.jsx';
 
 function App() {
-  const [count, setCount] = useState(0)
 
   return (
     <>
